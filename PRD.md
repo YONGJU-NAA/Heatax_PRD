@@ -1,5 +1,5 @@
 # PRD — Internal Evaluation Manager
-
+https://internal-eval-manager.vercel.app/today
 > 한국지역난방공사 내부경영평가 예측·관리 도구
 > 본 문서는 저장소의 **실제 구현 상태**(2026-07-07 기준, 커밋 `3f640a3`)를 반영한 최신 PRD다.
 > 구현 이전 계획본은 `docs/ai-pioneer/PRD.md`에 역사적 기록으로 남아 있다.
